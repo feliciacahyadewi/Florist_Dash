@@ -1,28 +1,25 @@
 fileFormatVersion: 2
-guid: d3bc88c64ad78224aaee582e6c9f7eaa
+guid: 61452cd299614df478d5aed28afc768a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5694967909692546949
-    second: Jam 9_0
+      213: -4187306849759711040
+    second: Jam 18_0
   - first:
-      213: -1795133630747451540
-    second: Jam 9_1
+      213: -2145760469689258154
+    second: Jam 18_1
   - first:
-      213: 3233726907763094114
-    second: Jam 9_2
+      213: -7691135605740855573
+    second: Jam 18_2
   - first:
-      213: -5455873267645599454
-    second: Jam 9_3
+      213: 6251665148872118859
+    second: Jam 18_3
   - first:
-      213: -6576085138516364911
-    second: Jam 9_4
+      213: 5503945039125522532
+    second: Jam 18_4
   - first:
-      213: 2643303383661431701
-    second: Jam 9_5
-  - first:
-      213: -5802313871734545872
-    second: Jam 9_6
+      213: 4248948177266829987
+    second: Jam 18_5
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -131,7 +128,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Jam 9_0
+      name: Jam 18_0
       rect:
         serializedVersion: 2
         x: 2968
@@ -146,14 +143,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 58f19700427980f40800000000000000
-      internalID: 5694967909692546949
+      spriteID: 0c0338efa92b3e5c0800000000000000
+      internalID: -4187306849759711040
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Jam 9_1
+      name: Jam 18_1
       rect:
         serializedVersion: 2
         x: 1366
@@ -168,14 +165,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c6fd0fe49776617e0800000000000000
-      internalID: -1795133630747451540
+      spriteID: 65fa817b83ab832e0800000000000000
+      internalID: -2145760469689258154
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Jam 9_2
+      name: Jam 18_2
       rect:
         serializedVersion: 2
         x: 1388
@@ -190,14 +187,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 26277d55d7180ec20800000000000000
-      internalID: 3233726907763094114
+      spriteID: bee157c7ae8934590800000000000000
+      internalID: -7691135605740855573
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Jam 9_3
+      name: Jam 18_3
       rect:
         serializedVersion: 2
         x: 2861
@@ -212,36 +209,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2213f666b28d844b0800000000000000
-      internalID: -5455873267645599454
+      spriteID: b425635845062c650800000000000000
+      internalID: 6251665148872118859
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Jam 9_4
-      rect:
-        serializedVersion: 2
-        x: 2872
-        y: 1045
-        width: 157
-        height: 157
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 191b10a786d0db4a0800000000000000
-      internalID: -6576085138516364911
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Jam 9_5
+      name: Jam 18_4
       rect:
         serializedVersion: 2
         x: 1365
@@ -256,14 +231,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 59b4ab03c66eea420800000000000000
-      internalID: 2643303383661431701
+      spriteID: 468a9581ad0f16c40800000000000000
+      internalID: 5503945039125522532
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Jam 9_6
+      name: Jam 18_5
       rect:
         serializedVersion: 2
         x: 2863
@@ -278,8 +253,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 032e0ff864a0a7fa0800000000000000
-      internalID: -5802313871734545872
+      spriteID: 3aa6807fadb47fa30800000000000000
+      internalID: 4248948177266829987
       vertices: []
       indices: 
       edges: []
@@ -298,13 +273,12 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Jam 9_0: 5694967909692546949
-      Jam 9_1: -1795133630747451540
-      Jam 9_2: 3233726907763094114
-      Jam 9_3: -5455873267645599454
-      Jam 9_4: -6576085138516364911
-      Jam 9_5: 2643303383661431701
-      Jam 9_6: -5802313871734545872
+      Jam 18_0: -4187306849759711040
+      Jam 18_1: -2145760469689258154
+      Jam 18_2: -7691135605740855573
+      Jam 18_3: 6251665148872118859
+      Jam 18_4: 5503945039125522532
+      Jam 18_5: 4248948177266829987
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

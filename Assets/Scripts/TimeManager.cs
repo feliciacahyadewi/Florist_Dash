@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
@@ -14,6 +15,7 @@ public class TimeManager : MonoBehaviour
     [SerializeField] private TextMeshProUGUI clockText;
     [SerializeField] private Image clockImage;
     [SerializeField] private Sprite[] clockSprites;
+    [SerializeField] private Sprite closedClockSprite;
     [SerializeField] private GameObject dayEndPanel;
     [SerializeField] private TextMeshProUGUI statsText;
 
@@ -50,6 +52,7 @@ public class TimeManager : MonoBehaviour
             {
                 isClosingTime = true;
                 OrderManager.Instance.isStoreOpen = false;
+                StartCoroutine(ChangeClockToGray(10f));
             }
         }
     }
@@ -74,10 +77,25 @@ public class TimeManager : MonoBehaviour
     {
         isDayEnded = true;
         OrderManager.Instance.isStoreOpen = false;
+        if (closedClockSprite != null && clockImage != null)
+        {
+            clockImage.sprite = closedClockSprite;
+        }
         int totalBenar = OrderManager.Instance.correctOrdersCount;
         int totalUang = MoneyManager.Instance.GetCurrentMoney();
         statsText.text = "Good job!\n \n" + "Total Correct Orders: " + totalBenar + "\n"
             +  "Total Money Earned: " + totalUang;
         dayEndPanel.SetActive(true);
     }
+
+    private IEnumerator ChangeClockToGray(float delay)
+    {
+        yield return new WaitForSeconds(delay);
+
+        if (closedClockSprite != null && clockImage != null)
+        {
+            clockImage.sprite = closedClockSprite;
+        }
+    }
 }
+
