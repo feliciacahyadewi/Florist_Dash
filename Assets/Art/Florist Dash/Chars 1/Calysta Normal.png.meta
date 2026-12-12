@@ -3,17 +3,20 @@ guid: 9865b12a5c694e947ab30a4838b24292
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 836985899293716516
-    second: Calysta Happy_0
+      213: -2356936675172346175
+    second: Calysta Normal_0
   - first:
-      213: 7494091637025708321
-    second: Calysta Happy_1
+      213: -4683394080642601837
+    second: Calysta Normal_1
   - first:
-      213: -4448388921084339952
-    second: Calysta Happy_2
+      213: 7174571839433022791
+    second: Calysta Normal_2
   - first:
-      213: 5195076258024961768
-    second: Calysta Happy_3
+      213: 4596578453431171780
+    second: Calysta Normal_3
+  - first:
+      213: -2996925116369183073
+    second: Calysta Normal_4
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -122,13 +125,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Calysta Happy_0
+      name: Calysta Normal_0
       rect:
         serializedVersion: 2
         x: 2886
-        y: 1
+        y: 0
         width: 1761
-        height: 3138
+        height: 3139
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -137,14 +140,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 420b969ad329d9b00800000000000000
-      internalID: 836985899293716516
+      spriteID: 1c6134ed49a7a4fd0800000000000000
+      internalID: -2356936675172346175
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Calysta Happy_1
+      name: Calysta Normal_1
       rect:
         serializedVersion: 2
         x: 5178
@@ -159,14 +162,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 129942373ac500860800000000000000
-      internalID: 7494091637025708321
+      spriteID: 39c6128b5ed310fb0800000000000000
+      internalID: -4683394080642601837
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Calysta Happy_2
+      name: Calysta Normal_2
       rect:
         serializedVersion: 2
         x: 5561
@@ -181,14 +184,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0191cf748d52442c0800000000000000
-      internalID: -4448388921084339952
+      spriteID: 74d1de05313319360800000000000000
+      internalID: 7174571839433022791
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Calysta Happy_3
+      name: Calysta Normal_3
       rect:
         serializedVersion: 2
         x: 4636
@@ -203,8 +206,30 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8e6b4acf45e981840800000000000000
-      internalID: 5195076258024961768
+      spriteID: 4cabafaefb35acf30800000000000000
+      internalID: 4596578453431171780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Calysta Normal_4
+      rect:
+        serializedVersion: 2
+        x: 5068
+        y: 268
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9e5e5c2c78c866d0800000000000000
+      internalID: -2996925116369183073
       vertices: []
       indices: 
       edges: []
@@ -223,10 +248,11 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Calysta Happy_0: 836985899293716516
-      Calysta Happy_1: 7494091637025708321
-      Calysta Happy_2: -4448388921084339952
-      Calysta Happy_3: 5195076258024961768
+      Calysta Normal_0: -2356936675172346175
+      Calysta Normal_1: -4683394080642601837
+      Calysta Normal_2: 7174571839433022791
+      Calysta Normal_3: 4596578453431171780
+      Calysta Normal_4: -2996925116369183073
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

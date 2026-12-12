@@ -1,5 +1,8 @@
+using System;
 using UnityEngine;
 using System.Collections.Generic;
+using System.Collections;
+using Unity.Mathematics;
 
 public class BouquetManager : MonoBehaviour
 {
@@ -13,6 +16,8 @@ public class BouquetManager : MonoBehaviour
     [SerializeField] private Transform paperSnapPoint;
     [SerializeField] private GameObject snapFlowerPrefab;
     [SerializeField] private GameObject snapPaperPrefab;
+    [SerializeField] private Transform trashCanTarget;
+    [SerializeField] private float throwDuration = 0.5f;
     private GameObject currentPaper;
 
     private Dictionary<Transform, SnapFlowerInstance> occupiedSnaps = new();
@@ -188,16 +193,50 @@ public class BouquetManager : MonoBehaviour
     
     public void ThrowBouquet()
     {
-        currentReadyRecipe = null;
-        finalBouquetDisplay.gameObject.SetActive(false);
-        craftingTable.SetActive(true);
-        
         btnGive.SetActive(false);
         btnThrow.SetActive(false);
-        btnMake.SetActive(true);
-        
+        btnMake.SetActive(false);
+
+        if (trashCanTarget != null)
+        {
+            StartCoroutine(ThrowAnimation());
+        }
+        else
+        {
+            FinishThrow();
+        }
+
     }
 
+    private IEnumerator ThrowAnimation()
+    {
+        Vector3 startPos = finalBouquetDisplay.transform.position;
+        Vector3 targetPos = trashCanTarget.transform.position;
+        Vector3 startScale = finalBouquetDisplay.transform.localScale;
+        float elapsed = 0f;
+        while (elapsed < throwDuration)
+        {
+            elapsed += Time.deltaTime;
+            float t = elapsed / throwDuration;
+            Vector3 currentPos = Vector3.Lerp(startPos, targetPos, t);
+            currentPos.y += Mathf.Sin(t * Mathf.PI) * 1.5f;
+            finalBouquetDisplay.transform.position = currentPos;
+            finalBouquetDisplay.transform.localScale = Vector3.Lerp(startScale, Vector3.zero, t);
+            finalBouquetDisplay.transform.Rotate(0f, 0f,360f * Time.deltaTime);
+            yield return 0;
+        }
+        FinishThrow();
+    }
+
+    private void FinishThrow()
+    {
+        currentReadyRecipe = null;
+        finalBouquetDisplay.gameObject.SetActive(false);
+        finalBouquetDisplay.transform.position = initialBouquetPosition;
+        finalBouquetDisplay.transform.rotation = Quaternion.identity;
+        btnMake.SetActive(true);
+    }
+    
     private void ClearCraftingTable()
     {
         foreach (var snap in occupiedSnaps.Values)

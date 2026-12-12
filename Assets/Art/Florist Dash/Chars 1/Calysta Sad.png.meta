@@ -14,6 +14,9 @@ TextureImporter:
   - first:
       213: 7655004197384487725
     second: Calysta Sad_3
+  - first:
+      213: 6914794123445629239
+    second: Calysta Sad_4
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -126,9 +129,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 2886
-        y: 1
+        y: 0
         width: 1761
-        height: 3138
+        height: 3139
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -209,6 +212,28 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: Calysta Sad_4
+      rect:
+        serializedVersion: 2
+        x: 5068
+        y: 268
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7317fee7e9846ff50800000000000000
+      internalID: 6914794123445629239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -227,6 +252,7 @@ TextureImporter:
       Calysta Sad_1: 3912061133457171762
       Calysta Sad_2: 1561461796228351661
       Calysta Sad_3: 7655004197384487725
+      Calysta Sad_4: 6914794123445629239
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

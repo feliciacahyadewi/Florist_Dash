@@ -2,6 +2,8 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using UnityEngine.SceneManagement;
+
 
 public class TimeManager : MonoBehaviour
 {
@@ -96,6 +98,11 @@ public class TimeManager : MonoBehaviour
         {
             clockImage.sprite = closedClockSprite;
         }
+    }
+
+    public void ContinueGame()
+    {
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 }
 
